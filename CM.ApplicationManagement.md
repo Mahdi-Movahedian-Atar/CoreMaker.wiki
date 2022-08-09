@@ -13,7 +13,48 @@ ApplicationManagements job is to provide basic structure for interactions betwee
 Make sure to reference `CM.ApplicationManagement` in your package Assembly Definition.
 
 ## Start Up
-1. Create a monobehaver script.
-2. 
+1. Add the name of your package to ApplicationManagerSetting (CoreMaker/ApplicationManagerSetting). Order of package does not matter, we put load order in later.
+2. Create a `MonoBehaviour` script.
+3. Create a new method with no parameters to add it to start up events.
+4. Add the method you created to PrimaryApplicationStartUp(`PrimaryApplicationStartUp.AddStartUp("PakageName", loadOrederIndex).AddListener(startUp);`) or SecondaryApplicationStartUp(`SecondaryApplicationStartUp.AddStartUp("PakageName", loadOrederIndex).AddListener(startUp);`) in `Awake()`.
+5. Make sure to use `ApplicationManager.SetApplicationPartState("PakageName",state);` to set the state of your package.
 
+Example
+`public class PackageStartUp : MonoBehaviour
+{
+    public void Awake()
+    {
+        PrimaryApplicationStartUp.AddStartUp("PakageName", loadOrederIndex).AddListener(_startUp);
+    }
 
+    private void _startUp()
+    {
+        ApplicationManager.SetApplicationPartState("PakageName", false);
+
+        //Every thing you need to set up
+
+        ApplicationManager.SetApplicationPartState("PakageName", true);
+    }
+}`
+
+`
+
+public class PackageStartUp : MonoBehaviour
+
+{
+    public void Awake()
+    {
+
+        PrimaryApplicationStartUp.AddStartUp("PakageName", loadOrederIndex).AddListener(_startUp);
+
+    }
+
+    private void _startUp()
+    {
+        ApplicationManager.SetApplicationPartState("PakageName", false);
+
+        //Every thing you need to set up
+
+        ApplicationManager.SetApplicationPartState("PakageName", true);
+    }
+}
