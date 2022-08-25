@@ -1,7 +1,7 @@
 This is the the overview of the whole project.
 
 # Overall Map
-![Overall Map](https://user-images.githubusercontent.com/110589825/183289787-5e536d10-b5b0-4855-a994-75ebda9e5ddf.jpg)
+![UML2_1](https://user-images.githubusercontent.com/110589825/186705253-ab3a8300-7f6f-44e1-ab81-f790ba60415d.png)
 ## How CoreMaker Works
 
 CoreMaker is made up of multiple packages with all placed into a multilevel hierarchy. Each package can only use packages that are located above the package in the same level or pakegaes in the previous levels.
