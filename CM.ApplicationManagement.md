@@ -7,7 +7,7 @@ ApplicationManagements job is to provide basic structure for interactions betwee
 
 # ApplicationManagements Map
 (May not be 100% accurate)
-![ApplicationManagements ](https://user-images.githubusercontent.com/110589825/183605823-932ddd7b-7111-40eb-be1f-579d1ff79fb2.jpg)
+![UML2_3](https://user-images.githubusercontent.com/110589825/187030577-31e260d5-75d8-43b9-86b8-3226dbb55172.png)
 
 # Overview
 
@@ -15,7 +15,7 @@ ApplicationManagements job is to provide basic structure for interactions betwee
 
 1. Add CM_ApplicationManagerGameObject in `/Packages/CoreMaker/Prefabs` to the scene that your using.
 2. Make Sure to correctly setup ApplicationManagerSetting in (CoreMaker/ApplicationManagerSetting).
-> * You should put the names of the non editor packages in ApplicationManagerSetting.
+> * You should put the names of non editor packages in ApplicationManagerSetting.
 
 # Start Up
 
