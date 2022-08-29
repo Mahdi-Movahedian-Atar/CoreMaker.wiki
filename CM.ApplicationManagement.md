@@ -19,7 +19,7 @@ ApplicationManagements job is to provide basic structure for interactions betwee
 
 # Start Up
 
-Use to 
+Used to prioritize the start of packages and individual classes.
 
 ## How to use
 
