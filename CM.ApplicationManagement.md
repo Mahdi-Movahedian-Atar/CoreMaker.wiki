@@ -29,21 +29,19 @@ ApplicationManagements job is to provide basic structure for interactions betwee
 
 Used to prioritize the start of packages and individual classes.
 
-## Primary StartUp
+## Primary Start Up
 
 Prioritize the start of packages. For example, if your package needs to use CM.DataManager, you need it to setup before your package so your package can use it.
 
-## How to use
+You need to specify the execution order in ApplicationManagerSetting in (CoreMaker/ApplicationManagerSetting).
 
-1. Put 
-
-## Standard implementation
+### Standard implementation
 
 1. Make sure to reference `CM.ApplicationManagement` in your package Assembly Definition.
-2. Add the name of your package to ApplicationManagerSetting (CoreMaker/ApplicationManagerSetting). Order of package does not matter, we put load order in later.
+2. Add the name of your package to ApplicationManagerSetting (CoreMaker/ApplicationManagerSetting).
 3. Create a `MonoBehaviour` script.
 4. Create a new method with no parameters to add it to start up events.
-5. Add the method you created to PrimaryApplicationStartUp(`PrimaryApplicationStartUp.AddStartUp("PakageName", loadOrederIndex).AddListener(startUp);`) or SecondaryApplicationStartUp(`SecondaryApplicationStartUp.AddStartUp("PakageName", loadOrederIndex).AddListener(startUp);`) in `Awake()`.
+5. Add the method you created to PrimaryApplicationStartUp(`PrimaryApplicationStartUp.AddStartUp("PakageName").AddListener(startUp);`) in `Awake()`.
 6. Make sure to use `ApplicationManager.SetApplicationPartState("PakageName",state);` to set the state of your package.
 
 Example
