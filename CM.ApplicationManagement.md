@@ -1,13 +1,19 @@
 ApplicationManagements job is to provide basic structure for interactions between packages.
 
+***
+
 # What does ApplicationManagements do?
 * Setup Packages in a particular order.
 * Communicate with other packages or packages without directly referencing them.
 * Scene transition.
 
+***
+
 # ApplicationManagements Map
 (May not be 100% accurate)
 ![UML2_3](https://user-images.githubusercontent.com/110589825/187030577-31e260d5-75d8-43b9-86b8-3226dbb55172.png)
+
+***
 
 # Overview
 
@@ -17,13 +23,15 @@ ApplicationManagements job is to provide basic structure for interactions betwee
 2. Make Sure to correctly setup ApplicationManagerSetting in (CoreMaker/ApplicationManagerSetting).
 > * You should put the names of non editor packages in ApplicationManagerSetting.
 
+***
+
 # Start Up
 
 Used to prioritize the start of packages and individual classes.
 
 ## Primary StartUp
 
-
+Prioritize the start of packages. For example, if your package needs to use CM.DataManager, you need it to setup before your package so your package can use it.
 
 ## How to use
 
