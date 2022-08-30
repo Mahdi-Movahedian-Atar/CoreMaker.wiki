@@ -21,6 +21,10 @@ ApplicationManagements job is to provide basic structure for interactions betwee
 
 Used to prioritize the start of packages and individual classes.
 
+## Primary StartUp
+
+
+
 ## How to use
 
 1. Put 
