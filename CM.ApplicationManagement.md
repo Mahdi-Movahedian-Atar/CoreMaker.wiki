@@ -101,4 +101,4 @@
 >> 1. Create a scene Only for loading (Note: Order of this scene in the Build Setting must be 0) (Note: This scene should only be used for loading, so it's better not to use any packages in this scene).
 >> 2. Add a SceneLoader Component to a GameObject in your SceneLoader scene (SceneLoader must be a component only in the scene loader scene).
 >> 3. You can use the LoadProgress float (in `SceneLoader.LoadProgress`) to create something like a loading bar.
->> 4. Use `ChangeScene(SceneIndex)` to change scenes.
+>> 4. Use `ChangeScene(SceneIndex);` to change scenes.
