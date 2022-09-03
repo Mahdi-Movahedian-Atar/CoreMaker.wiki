@@ -1,13 +1,19 @@
 >ApplicationManagements job is to provide basic structure for interactions between packages.
 
+***
+
 ># What does ApplicationManagements do?
 >* Setup Packages in a particular order.
 >* Communicate with other packages or packages without directly referencing them.
 >* Scene transition.
 
+***
+
 ># ApplicationManagements Map
 >(May not be 100% accurate)
 >![UML2_3](https://user-images.githubusercontent.com/110589825/187030577-31e260d5-75d8-43b9-86b8-3226dbb55172.png)
+
+***
 
 ># Overview
 >
@@ -16,6 +22,22 @@
 >>1. Add CM_ApplicationManagerGameObject in `/Packages/CoreMaker/Prefabs` to the scene that your using.
 >>2. Make Sure to correctly setup ApplicationManagerSetting in (CoreMaker/ApplicationManagerSetting).
 >> * You should put the names of non editor packages in ApplicationManagerSetting.
+
+***
+
+># ApplicationManager
+>
+>Used to save and set the fallowing information:
+>1. Public Speed
+>2. State of packages that need to be setup
+>3. State of the whole application
+>
+>>## How to use
+>> Add the name of packages that need to be setup to ApplicationManagerSetting (CoreMaker/ApplicationManagerSetting).
+>>
+>> Use `ApplicationManager.SetApplicationPartState("PakageName",state);` to set the state of packages (All states set to false by default).
+
+***
 
 ># StartUp
 >
