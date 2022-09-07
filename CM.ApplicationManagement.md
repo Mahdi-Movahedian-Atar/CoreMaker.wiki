@@ -107,7 +107,11 @@
 
 > # BucketSystem
 >
+>Handles the communications between multiple classes without having to reference them in every single class.
 >
+>For example, when a number of enemies are killed, you receive an achievement and an event happens. You can use BucketSystem to achieve this result without having to reference multiple classes in each other. 
 >
->
->
+>>## How to use
+>> Add the name of packages that need to be setup to ApplicationManagerSetting (CoreMaker/ApplicationManagerSetting).
+>>
+>> Use `ApplicationManager.SetApplicationPartState("PakageName",state);` to set the state of packages (All states set to false by default).
