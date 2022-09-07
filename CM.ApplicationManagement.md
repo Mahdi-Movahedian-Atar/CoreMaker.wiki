@@ -102,3 +102,12 @@
 >> 2. Add a SceneLoader Component to a GameObject in your SceneLoader scene (SceneLoader must be a component only in the scene loader scene).
 >> 3. You can use the LoadProgress float (in `SceneLoader.LoadProgress`) to create something like a loading bar.
 >> 4. Use `ChangeScene(SceneIndex);` to change scenes.
+
+***
+
+> # BucketSystem
+>
+>
+>
+>
+>
