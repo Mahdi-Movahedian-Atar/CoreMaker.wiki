@@ -2,13 +2,6 @@
 
 ***
 
-># What does ApplicationManagements do?
->* Setup Packages in a particular order.
->* Communicate with other packages or packages without directly referencing them.
->* Scene transition.
-
-***
-
 ># ApplicationManagements Map
 >(May not be 100% accurate)
 >![UML2_3](https://user-images.githubusercontent.com/110589825/187030577-31e260d5-75d8-43b9-86b8-3226dbb55172.png)
@@ -16,6 +9,11 @@
 ***
 
 ># Overview
+>
+>># What does ApplicationManagements do?
+>>* Setup Packages in a particular order.
+>>* Communicate with other packages or packages without directly referencing them.
+>>* Scene transition.
 >
 >>## How to use
 >>
@@ -33,6 +31,7 @@
 >3. State of the whole application
 >
 >>## How to use
+>>
 >> Add the name of packages that need to be setup to ApplicationManagerSetting (CoreMaker/ApplicationManagerSetting).
 >>
 >> Use `ApplicationManager.SetApplicationPartState("PakageName",state);` to set the state of packages (All states set to false by default).
@@ -50,12 +49,13 @@
 >>
 >>>### Standard implementation
 >>>
->>>1. Make sure to reference `CM.ApplicationManagement` in your package Assembly Definition.
->>>2. Add the name of your package to ApplicationManagerSetting (CoreMaker/ApplicationManagerSetting).
->>>3. Create a `MonoBehaviour` script.
->>>4. Create a new method with no parameters to add it to start up events.
->>>5. Add the method you created to PrimaryApplicationStartUp(`PrimaryApplicationStartUp.AddStartUp("PakageName").AddListener(startUp);`) in `Awake()`.
->>>6. Make sure to use `ApplicationManager.SetApplicationPartState("PakageName",state);` to set the state of your package.
+>>>1. Put CM_ApplicationManagerGameObject in `\Packages\CoreMaker\Prefabs`, in your the scene that needs to use ApplicationManager.
+>>>2. Make sure to reference `CM.ApplicationManagement` in your package Assembly Definition.
+>>>3. Add the name of your package to ApplicationManagerSetting (CoreMaker/ApplicationManagerSetting).
+>>>4. Create a `MonoBehaviour` script.
+>>>5. Create a new method with no parameters to add it to start up events.
+>>>6. Add the method you created to PrimaryApplicationStartUp(`PrimaryApplicationStartUp.AddStartUp("PakageName").AddListener(startUp);`) in `Awake()`.
+>>>7. Make sure to use `ApplicationManager.SetApplicationPartState("PakageName",state);` to set the state of your package.
 >>>
 >>>Example
 >>>
@@ -86,9 +86,11 @@
 >>
 >>>### Standard implementation
 >>>
->>>1. Create a `MonoBehaviour` script.
->>>2. Create a startUp method in your class.
->>>3. Add the startUp method to SecondaryApplicationStartUp(`PrimaryApplicationStartUp.AddStartUp("PakageName", executionIndex).AddListener(startUp);`) in `Awake()`.
+>>>1. Put CM_ApplicationManagerGameObject in `\Packages\CoreMaker\Prefabs`, in your the scene that needs to use ApplicationManager.
+>>>2. Make sure to reference `CM.ApplicationManagement` in your package Assembly Definition.
+>>>3. Create a `MonoBehaviour` script.
+>>>4. Create a startUp method in your class.
+>>>5. Add the startUp method to SecondaryApplicationStartUp(`PrimaryApplicationStartUp.AddStartUp("PakageName", executionIndex).AddListener(startUp);`) in `Awake()`.
 
 ***
 
@@ -111,7 +113,12 @@
 >
 >For example, when a number of enemies are killed, you receive an achievement and an event happens. You can use BucketSystem to achieve this result without having to reference multiple classes in each other. 
 >
+>>### Standard implementation
+>>
+>>Put CM_ApplicationManagerGameObject in `\Packages\CoreMaker\Prefabs`, in your the scene that needs to use ApplicationManager.
+>>
 >>## How to use
+>>
 >> Add the name of packages that need to be setup to ApplicationManagerSetting (CoreMaker/ApplicationManagerSetting).
 >>
 >> Use `ApplicationManager.SetApplicationPartState("PakageName",state);` to set the state of packages (All states set to false by default).
