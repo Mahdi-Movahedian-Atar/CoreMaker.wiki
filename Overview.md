@@ -1,5 +1,7 @@
 > This is the the overview of the whole project.
 
+***
+
 > # Overall Map
 > ![UML2_1](https://user-images.githubusercontent.com/110589825/186705253-ab3a8300-7f6f-44e1-ab81-f790ba60415d.png)
 >> ## How CoreMaker Works
@@ -9,6 +11,8 @@
 >> Editor level may use all other packages but not each other. 
 >> 
 >> Note: all packages have their own assembly.
+
+***
 
 > # How to expand CoreMaker
 > 
