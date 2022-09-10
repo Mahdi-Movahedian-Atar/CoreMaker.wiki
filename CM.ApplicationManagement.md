@@ -137,31 +137,120 @@
 >>## `ApplicationManager`
 >>Inherits from: `ScriptableObject`
 >>
+>>Manages the state of packages.
+>>
 >>>### variables
 >>> | Type | Name | Description |
 >>> |------|------|-------------|
->>> | Public int | `PublicSpeed` | An alternative to `Time.timeScale`. |
->>> | Public bool | `IsApplicationReady` | Shows if every package is ready. |
->>> | Public bool[] | `ApplicationPackageStates` | Shows if every packages ready. |
->>> | Public string[] | `ApplicationPackageNames` | Name of packages. |
+>>> | `public static ApplicationManager` | `CurrentApplicationManager` | Singleton pattern. |
+>>> | `private static ApplicationManager` | `_currentApplicationManager` | Singleton pattern. |
+>>> | `public int` | `PublicSpeed` | An alternative to `Time.timeScale`. |
+>>> | `public bool` | `IsApplicationReady` | Shows if every package is ready. |
+>>> | `public bool[]` | `ApplicationPackageStates` | Shows if every packages ready. |
+>>> | `public string[]` | `ApplicationPackageNames` | Name of packages. |
 >>
 >>>### Methods
 >>> | Type | Name | Description |
 >>> |------|------|-------------|
->>> | Public static void | `SetApplicationPackageState(string packageName, bool state)` | Set the states of packages. |
+>>> | `public static void` | `SetApplicationPackageState(string packageName, bool state)` | Set the states of packages. |
 >
 >>## `PrimaryApplicationStartUp`
 >>Inherits from: `MonoBehaviour`
 >>
+>>Prioritize the start of packages.
+>>
+>>It must be placed inside each scene that uses it.
+>>
 >>>### variables
 >>> | Type | Name | Description |
 >>> |------|------|-------------|
->>> | Public static List<string> | `StartUpNames` | Name of Pakages |
->>> | Public bool | `IsApplicationReady` | Shows if every package is ready. |
->>> | Public bool[] | `ApplicationPackageStates` | Shows if every packages ready. |
->>> | Public string[] | `ApplicationPackageNames` | Name of packages. |
+>>> | `public static List<string>` | `StartUpNames` | Name of Pakages, will be the same as `ApplicationManager.ApplicationPackageNames`.|
+>>> | `public static List<UnityEvent>` | `StartUpEvents` | Event for StartUp Methods. |
+>>> | `private static bool` | `_isInternalize` | Is class set up. |
 >>
 >>>### Methods
 >>> | Type | Name | Description |
 >>> |------|------|-------------|
->>> | Public static void | `SetApplicationPackageState(string packageName, bool state)` | Set the states of packages. |
+>>> | `public static UnityEvent` | `AddStartUp(string packageName)` | Return events associated with certain packages. |
+>>> | `private static void` | `_internalize()` | Internalizes the class. |
+>
+>>## `SecondaryApplicationStartUp`
+>>Inherits from: `MonoBehaviour`
+>>
+>>Prioritize the start of individual classes.
+>>
+>>It must be placed inside each scene that uses it.
+>>
+>>>### variables
+>>> | Type | Name | Description |
+>>> |------|------|-------------|
+>>> | `public static List<string>` | `StartUpNames` | Name of Pakages, will be the same as `ApplicationManager.ApplicationPackageNames`.|
+>>> | `public static List<UnityEvent>` | `StartUpEvents` | Event for StartUp Methods. |
+>>> | `public static List<UnityEvent>` | `StartUpEvents` | Event for StartUp Methods. |
+>>> | `public static List<int>` | `StartUpOrder` | Order of StartUp events. |
+>>
+>>>### Methods
+>>> | Type | Name | Description |
+>>> |------|------|-------------|
+>>> | `public static UnityEvent` | `AddStartUp(startUpName string, startUpOrder int)` | Creates and returns events associated with certain classes. |
+>>> | `public static void` | `StartUp()` | invoke startup events based on given order. |
+>
+>>## `SceneLoader`
+>>Inherits from: `MonoBehaviour`
+>>
+>>Use to change Scenes.
+>>
+>>Only add a SceneLoader Component to a GameObject in your SceneLoader scene index of SceneLoader scene with must be 0.
+>>
+>>>### variables
+>>> | Type | Name | Description |
+>>> |------|------|-------------|
+>>> | `private static int` | `_sceneIndex` | Index of the scene that is in the process of transitioning into.|
+>>> | `public static int` | `SceneIndex` | Returns `_sceneIndex`. |
+>>> | `private static float` | `_loadProgress` | Shows load progress between 0 and 1. |
+>>> | `public static float` | `LoadProgress` | Returns `_loadProgress`. |
+>>
+>>>### Methods
+>>> | Type | Name | Description |
+>>> |------|------|-------------|
+>>> | `public static void` | `ChangeScene(int index)` | Change scenes based on scene index. |
+>>> | `private static IEnumerator` | `_loadScene()` | Loads scenes. |
+>
+>>## `BucketSystem`
+>>Inherits from: `MonoBehaviour`
+>>
+>>Handles the communications between multiple classes without having to reference them in every single class.
+>>
+>>It must be placed inside each scene that uses it.
+>>
+>>>### variables
+>>> | Type | Name | Description |
+>>> |------|------|-------------|
+>>> | `private static List<BucketMassage>` | `_bucketMassages` | List of messages that were thrown into a bucket in each frame. |
+>>> | `private static List<string>` | `_bucketMassageNames` | Assigned name of all methods that subscribed to BucketSystem. |
+>>> | `private static List<UnityEvent<BucketMassage>>` | `_bucketMassageEvents` | Events of all methods that subscribed to BucketSystem. |
+>>> | `private static List<string>` | `_actorFilter` | Given actor filters. |
+>>> | `private static List<string>` | `_actFilter` | Given act filters. |
+>>> | `private static List<string>` | `_actedFilter` | Given acted filters. |
+>>> | `private static List<int>` | `_actCountFilter` | Given act count filters. |
+>>
+>>>### Methods
+>>> | Type | Name | Description |
+>>> |------|------|-------------|
+>>> | `public static void` | `TrowToBucket(BucketMassage bucketMassage)` | Trow messages to the bucket to be received by appropriate listeners. |
+>>> | `public static UnityEvent<BucketMassage>` | `SubscribeToBucket(string actorFilter, string actFilter, string actedFilter, int actCountFilter , string eventName)` | Used to subscribe to bucket. You can specify filters or use a null to not use a specific filter.|
+>>> | `public static void` | `UnSubscribeToBucket(string eventName)` | Used to ussubscribe to bucket. |
+>
+>>## `BucketMessage`
+>>
+>>Use to give and receive massages using BucketSystem..
+>>
+>>>### variables
+>>> | Type | Name | Description |
+>>> |------|------|-------------|
+>>> | `public string` | `Actor` | Reserved for the actor. |
+>>> | `public string` | `Act` | Reserved for the act. |
+>>> | `public string` | `Acted` | Reserved for the acted. |
+>>> | `public int` | `ActCount` | Number of acts. |
+>>> | `public object` | `Message ` | Message that needed to be sent. |
+
