@@ -113,12 +113,19 @@
 >
 >For example, when a number of enemies are killed, you receive an achievement and an event happens. You can use BucketSystem to achieve this result without having to reference multiple classes in each other. 
 >
->>### Standard implementation
+>>## Standard implementation
 >>
 >>Put CM_ApplicationManagerGameObject in `\Packages\CoreMaker\Prefabs`, in your the scene that needs to use ApplicationManager.
->>
+>
 >>## How to use
 >>
->> Add the name of packages that need to be setup to ApplicationManagerSetting (CoreMaker/ApplicationManagerSetting).
->>
->> Use `ApplicationManager.SetApplicationPartState("PakageName",state);` to set the state of packages (All states set to false by default).
+>>>### listeners
+>>>
+>>> 1. you need a method with this (`void Method(BucketMessage)`) format.
+>>> 2. Add this method to `BucketSystem.SubscribeToBucket("actorFilter","actFilter","actedFilter",actCountFilter,"eventName").listener(Method());`. By filing parameters you can specify with massages will trigger your method. if there is any filter you don't want to use, declare it null instead, You must fill EventsName.
+>>>* Note: you can use `BucketSystem.UnSubscribeToBucket("eventName");` To remove your listener.
+>>>* Note: Multiple listeners at once can receive a message.
+>> 
+>>>### Trowing to bucket
+>>>
+>>> You can use `BucketSystem.TrowToBucket(BucketMessage);` to send massages to BucketSystem. listeners with fillters match your massage will be triggered and will receive your massage.
