@@ -129,3 +129,23 @@
 >>>### Trowing to bucket
 >>>
 >>> You can use `BucketSystem.TrowToBucket(BucketMessage);` to send massages to BucketSystem. listeners with fillters match your massage will be triggered and will receive your massage.
+
+***
+
+># CLasses details
+>
+>>## ApplicationManager
+>>Inherits from: ScriptableObject
+>>
+>>>### variables
+>>> | Type | Name | Description |
+>>> |------|------|-------------|
+>>> | Public int | `PublicSpeed` | An alternative to `Time.timeScale`. |
+>>> | Public bool | `IsApplicationReady` | Shows if every package is ready. |
+>>> | Public bool[] | `ApplicationPackageStates` | Shows if every packages ready. |
+>>> | Public string[] | `ApplicationPackageNames` | Name of packages. |
+>>
+>>>### Methods
+>>> | Type | Name | Description |
+>>> |------|------|-------------|
+>>> | Public static void | `SetApplicationPackageState(string packageName, bool state)` | Set the states of packages. |
