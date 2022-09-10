@@ -78,7 +78,7 @@
 >>>}
 >>>```
 >
->>## Secondary Start Up
+>>## SecondaryStartUp
 >>
 >>Prioritize the start of individual classes. All SecondaryStartUps will be called when all PrimaryStartUps have been called.
 >>
@@ -139,7 +139,7 @@
 >>
 >>Manages the state of packages.
 >>
->>>### variables
+>>>### Variables
 >>> | Type | Name | Description |
 >>> |------|------|-------------|
 >>> | `public static ApplicationManager` | `CurrentApplicationManager` | Singleton pattern. |
@@ -161,7 +161,7 @@
 >>
 >>It must be placed inside each scene that uses it.
 >>
->>>### variables
+>>>### Variables
 >>> | Type | Name | Description |
 >>> |------|------|-------------|
 >>> | `public static List<string>` | `StartUpNames` | Name of Pakages, will be the same as `ApplicationManager.ApplicationPackageNames`.|
@@ -181,7 +181,7 @@
 >>
 >>It must be placed inside each scene that uses it.
 >>
->>>### variables
+>>>### Variables
 >>> | Type | Name | Description |
 >>> |------|------|-------------|
 >>> | `public static List<string>` | `StartUpNames` | Name of Pakages, will be the same as `ApplicationManager.ApplicationPackageNames`.|
@@ -202,7 +202,7 @@
 >>
 >>Only add a SceneLoader Component to a GameObject in your SceneLoader scene index of SceneLoader scene with must be 0.
 >>
->>>### variables
+>>>### Variables
 >>> | Type | Name | Description |
 >>> |------|------|-------------|
 >>> | `private static int` | `_sceneIndex` | Index of the scene that is in the process of transitioning into.|
@@ -223,7 +223,7 @@
 >>
 >>It must be placed inside each scene that uses it.
 >>
->>>### variables
+>>>### Variables
 >>> | Type | Name | Description |
 >>> |------|------|-------------|
 >>> | `private static List<BucketMassage>` | `_bucketMassages` | List of messages that were thrown into a bucket in each frame. |
@@ -245,7 +245,7 @@
 >>
 >>Use to give and receive massages using BucketSystem..
 >>
->>>### variables
+>>>### Variables
 >>> | Type | Name | Description |
 >>> |------|------|-------------|
 >>> | `public string` | `Actor` | Reserved for the actor. |
