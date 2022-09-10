@@ -134,13 +134,29 @@
 
 ># CLasses details
 >
->>## ApplicationManager
->>Inherits from: ScriptableObject
+>>## `ApplicationManager`
+>>Inherits from: `ScriptableObject`
 >>
 >>>### variables
 >>> | Type | Name | Description |
 >>> |------|------|-------------|
 >>> | Public int | `PublicSpeed` | An alternative to `Time.timeScale`. |
+>>> | Public bool | `IsApplicationReady` | Shows if every package is ready. |
+>>> | Public bool[] | `ApplicationPackageStates` | Shows if every packages ready. |
+>>> | Public string[] | `ApplicationPackageNames` | Name of packages. |
+>>
+>>>### Methods
+>>> | Type | Name | Description |
+>>> |------|------|-------------|
+>>> | Public static void | `SetApplicationPackageState(string packageName, bool state)` | Set the states of packages. |
+>
+>>## `PrimaryApplicationStartUp`
+>>Inherits from: `MonoBehaviour`
+>>
+>>>### variables
+>>> | Type | Name | Description |
+>>> |------|------|-------------|
+>>> | Public static List<string> | `StartUpNames` | Name of Pakages |
 >>> | Public bool | `IsApplicationReady` | Shows if every package is ready. |
 >>> | Public bool[] | `ApplicationPackageStates` | Shows if every packages ready. |
 >>> | Public string[] | `ApplicationPackageNames` | Name of packages. |
