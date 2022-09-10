@@ -4,7 +4,7 @@
 
 ># ApplicationManagements Map
 >(May not be 100% accurate)
->![UML2_3](https://user-images.githubusercontent.com/110589825/187030577-31e260d5-75d8-43b9-86b8-3226dbb55172.png)
+![UML2_3](https://user-images.githubusercontent.com/110589825/189491291-c131141c-e2b8-43b4-a56e-a0245d8a33e4.jpeg)
 
 ***
 
