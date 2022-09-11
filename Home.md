@@ -1,5 +1,7 @@
 > Welcome to the CoreMaker wiki!
 
+***
+
 > # How to add CoreMake to your project
 >
 > Add CoreMaker to your project as a package.
