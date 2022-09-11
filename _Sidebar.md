@@ -1,37 +1,47 @@
+
 # [Home](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/wiki)
 
 # [Overview](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/wiki/Overview)
 
+<details>
+<summary>Overview List</summary>
+<br>
+
 [Overall map](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/wiki/Overview#overall-map)
 
-> [How coremaker works](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/wiki/Overview#how-coremaker-works)
+ - [How coremaker works](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/wiki/Overview#how-coremaker-works)
 
 [How to expand coremaker](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/wiki/Overview#how-to-expand-coremaker)
 
+</details>
+
 # [CM.ApplicationManagement](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/wiki/CM.ApplicationManagement)
+
+<details>
+<summary>CM.ApplicationManagements List</summary>
+<br>
 
 [ApplicationManagements Map](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/wiki/CM.ApplicationManagement#applicationmanagements-map)
 
 [Overview](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/wiki/CM.ApplicationManagement#overview)
-> [What does ApplicationManagements do?](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/wiki/CM.ApplicationManagement#what-does-applicationmanagements-do)
->
-> [How to use](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/wiki/CM.ApplicationManagement#how-to-use)
+- [What does ApplicationManagements do?](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/wiki/CM.ApplicationManagement#what-does-applicationmanagements-do)
+- [How to use](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/wiki/CM.ApplicationManagement#how-to-use)
 
 [ApplicationManager](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/wiki/CM.ApplicationManagement#applicationmanager)
->[How to use](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/wiki/CM.ApplicationManagement#how-to-use-1)
+- [How to use](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/wiki/CM.ApplicationManagement#how-to-use-1)
 
 [StartUp](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/wiki/CM.ApplicationManagement#startup)
->[PrimaryStartUp](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/wiki/CM.ApplicationManagement#primarystartup)
->>[Standard implementation](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/wiki/CM.ApplicationManagement#standard-implementation)
->
->[SecondaryStartUp](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/wiki/CM.ApplicationManagement#secondary-start-up)
->>[Standard implementation](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/wiki/CM.ApplicationManagement#standard-implementation-1)
+ - [PrimaryStartUp](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/wiki/CM.ApplicationManagement#primarystartup)
+   - [Standard implementation](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/wiki/CM.ApplicationManagement#standard-implementation)
+- [SecondaryStartUp](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/wiki/CM.ApplicationManagement#secondary-start-up)
+  - [Standard implementation](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/wiki/CM.ApplicationManagement#standard-implementation-1)
 
 [SceneLoader](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/wiki/CM.ApplicationManagement#sceneloader)
->[Standard implementation](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/wiki/CM.ApplicationManagement#standard-implementation-2)
+- [Standard implementation](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/wiki/CM.ApplicationManagement#standard-implementation-2)
 
 [BucketSystem](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/wiki/CM.ApplicationManagement#bucketsystem)
->[Standard implementation](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/wiki/CM.ApplicationManagement#standard-implementation-3)
->[How to use](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/wiki/CM.ApplicationManagement#how-to-use-2)
->>[listeners](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/wiki/CM.ApplicationManagement#listeners)
->>[Trowing to bucket](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/wiki/CM.ApplicationManagement#trowing-to-bucket)
+- [Standard implementation](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/wiki/CM.ApplicationManagement#standard-implementation-3)
+- [How to use](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/wiki/CM.ApplicationManagement#how-to-use-2)
+  - [listeners](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/wiki/CM.ApplicationManagement#listeners)
+  - [Trowing to bucket](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/wiki/CM.ApplicationManagement#trowing-to-bucket)
+</details>
