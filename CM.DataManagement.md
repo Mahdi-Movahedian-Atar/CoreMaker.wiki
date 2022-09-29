@@ -10,5 +10,4 @@
 ># Overview
 > 
 >>## What does ApplicationManagements do?
->> * Data will be saved in 
->> * Allows datas to be saved.
+>> * Organizes and saves data.
