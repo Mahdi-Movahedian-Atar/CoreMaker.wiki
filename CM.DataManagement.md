@@ -19,5 +19,8 @@
 >> * Normal data will be stored in 'Application.persistentDataPath/CurrentGeneralApplicationData.ApplicationName/ProfileName/SlotName/'.
 
 ># Standard implementation
-> 1.   Add data manager to ApplicationManagerSetting (CoreMaker/ApplicationManagerSetting) (It should load before any packages that uses it).
-> 1.   Put CM_DataManagerGameObject in \Packages\CoreMaker\Prefabs, in the scene that needs to use DataManager.
+>># Normal Saves
+>> 1.   Add CM.DataManagement to ApplicationManagerSetting (CoreMaker/ApplicationManagerSetting) (It should load before any packages that uses it).
+>> 2.   Put CM_DataManagerGameObject in '\Packages\CoreMaker\Prefabs', in the scene that needs to use DataManager.
+>> 3.   Create a new class that inharets from 'DataManagerMainObject, IDataManagerMainObject' witch will be responsable for getting and setting data.(Make sure to override 'OnSave()' and 'OnLoad()')
+>> 4.   
