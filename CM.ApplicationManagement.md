@@ -49,7 +49,7 @@
 >>
 >>>### Standard implementation
 >>>
->>>1. Put CM_ApplicationManagerGameObject in `\Packages\CoreMaker\Prefabs`, in your the scene that needs to use ApplicationManager.
+>>>1. Put CM_ApplicationManagerGameObject in `\Packages\CoreMaker\Prefabs`, in the scene that needs to use ApplicationManager.
 >>>2. Make sure to reference `CM.ApplicationManagement` in your package Assembly Definition.
 >>>3. Add the name of your package to ApplicationManagerSetting (CoreMaker/ApplicationManagerSetting).
 >>>4. Create a `MonoBehaviour` script.
