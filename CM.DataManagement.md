@@ -4,7 +4,8 @@
 ***
 
 ># DataManagements map
-
+>(May not be 100% accurate)
+![UML2_4](https://user-images.githubusercontent.com/110589825/221369863-93a11f3e-98c5-4e82-8f3f-b2b0768d5108.jpeg)
 ***
 
 ># Overview
@@ -17,6 +18,8 @@
 >> * Setting data will be saved in 'Application.persistentDataPath/CurrentGeneralApplicationData.ApplicationName/'.
 >> * Normal data will be stored in 'Application.persistentDataPath/CurrentGeneralApplicationData.ApplicationName/ProfileName/SlotName/'.
 
+***
+
 ># Standard implementation
 >># Normal Saves
 >> 1.   Add `CM.DataManagement` to ApplicationManagerSetting (CoreMaker/ApplicationManagerSetting) (It should load before any packages that uses it).
@@ -24,9 +27,13 @@
 >> 3.   Create a new class that inharets from `DataManagerMainObject`, `IDataManagerMainObject` witch will be responsable for getting and setting data.(Make sure to override `OnSave()` and `OnLoad()`)
 >> 4.   Make sure to specify the save name.
 >>   - Note: `OnSave()` is called when `SaveData(Type type)` or `SaveAllData()` is triggered.
+>>
 >>   - Note: `OnLoad()` is called when `LoadData(Type type)` or `LoadAllData()` is triggered.
+>>
 >>   - Note: It is best to insert all your data in `_thisSaveObject` and use methods in `ReadApplicationData` and `WriteApplicationData` to save and load your data.
+>>
 >>  - Note: Use `SerializationSurrogates` in `CreateBinaryFormatter()` to read and write non Serializable classes.
+>>
 >> - Note: It is best to create an instance of all your wanted data in a separate variable so it can be used in a case of a failed load.
 >>
 >>example:
@@ -81,10 +88,14 @@
 >> 3.   Create a new class that inharets from `DataSettingManagerMainObject`, `IDataManagerMainObject` witch will be responsable for getting and setting data.(Make sure to override `OnSave()` and `OnLoad()`)
 >> 4.   Make sure to specify the save name.
 >>   - Note: `OnSettingSave()` is called when `SaveSettingData(Type type)` or `SaveAllSettingData()` is triggered.
+>>
 >>   - Note: `OnSettingLoad()` is called when `LoadSettingData(Type type)` or `LoadAllSettingData()` is triggered.
+>>
 >>   - Note: `OnSettingReset()` is called when `ResetSettingData(Type type)` or `ResetAllSettingData()` is triggered.
+>>
 >>   - Note: It is best to insert all your data in `_thisSaveObject` and use methods in `ReadApplicationData` and `WriteApplicationData` to save and load your data.
 >>  - Note: Use `SerializationSurrogates` in `CreateBinaryFormatter()` to read and write non Serializable classes.
+>>
 >> - Note: It is best to create an instance of all your wanted data in a separate variable so it can be used in a case of a failed load.
 >>
 >>example:
@@ -137,3 +148,7 @@
 >>         }
 >>     }
 >>```
+
+***
+
+>
