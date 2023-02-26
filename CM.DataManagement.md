@@ -151,4 +151,21 @@
 
 ***
 
+> # CLasses details
+>>## `GeneralApplicationData`
+>>
+>>
+>>
+>>
 >
+>> ## `DataManager`
+>>Inherits from:  `GeneralApplicationData`
+>>Stores the path of the saves.
+>>>### Stores the path of the saves
+>>> | Type | Name | Description |
+>>> |------|------|-------------|
+>>> |`public  static  string[]`|`PlayerProfiles`|List of save profiles|
+>>> |`public  static  string`|`CurrentPlayerProfile`|Current profile in use|
+>>> |`public  static  string[]`|`SaveSlots`|List of save slots|
+>>> |`public  static  string`|`CurrentSaveSlot`|Current slot in use|
+>>> |`public  static  string`|`DefaultPath`|Full path to persistent data path|
