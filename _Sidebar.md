@@ -64,3 +64,42 @@
 </details>
 
 # [CM.DataManagement](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/wiki/CM.DataManagement)
+
+<details>
+<summary>CM.DataManagement List</summary>
+<br>
+
+## [DataManagements map](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/wiki/CM.DataManagement#datamanagements-map)
+
+## [Overview](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/wiki/CM.DataManagement#overview)
+
+- [What does DataManagement do?](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/wiki/CM.DataManagement#what-does-datamanagement-do)
+- [Where is the data stored?](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/wiki/CM.DataManagement#where-is-the-data-stored)
+
+## [Standard implementation](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/wiki/CM.DataManagement#standard-implementation)
+
+- [Normal Saves](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/wiki/CM.DataManagement#normal-saves)
+
+- [Setting Saves](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/wiki/CM.DataManagement#setting-saves)
+
+## [CLasses details](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/wiki/CM.DataManagement#classes-details)
+
+- [GeneralApplicationData](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/wiki/CM.DataManagement#generalapplicationdata)
+
+- [DataManager](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/wiki/CM.DataManagement#datamanager)
+
+- [ReadGameData](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/wiki/CM.DataManagement#readgamedata)
+
+- [WriteGameData](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/wiki/CM.DataManagement#writegamedata)
+
+- [DataManagerEventHandler](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/wiki/CM.DataManagement#datamanagereventhandler)
+
+- [IDataManagerMainObject](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/wiki/CM.DataManagement#idatamanagermainobject)
+
+- [DataManagerMainObject](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/wiki/CM.DataManagement#datamanagermainobject)
+
+- [DataManagerSettingMainObject](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/wiki/CM.DataManagement#datamanagersettingmainobject)
+
+- [DataManagerStartUp](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/wiki/CM.DataManagement#datamanagerstartup)
+
+</details>
