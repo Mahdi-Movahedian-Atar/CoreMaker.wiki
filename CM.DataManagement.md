@@ -178,7 +178,7 @@
 >>> |`public  static  string`|`CurrentSaveSlot`|Current slot in use|
 >>> |`public  static  string`|`DefaultPath`|Full path to persistent data path|
 >
->> ## `WriteGameData`
+>> ## `ReadGameData`
 >>Inherits from:  `DataManager`
 >>
 >>All Methods that read saves.
