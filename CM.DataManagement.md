@@ -3,7 +3,7 @@
 
 ***
 
-> Package dependencies: CM.ApplicationManagement
+> Package dependencies: [CM.ApplicationManagement](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/wiki/CM.ApplicationManagement)
 
 ***
 
