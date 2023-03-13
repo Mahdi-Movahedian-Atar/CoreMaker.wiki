@@ -3,6 +3,10 @@
 
 ***
 
+> Package dependencies: CM.ApplicationManagement
+
+***
+
 ># DataManagements map
 >(May not be 100% accurate)
 ![UML2_4](https://user-images.githubusercontent.com/110589825/221369863-93a11f3e-98c5-4e82-8f3f-b2b0768d5108.jpeg)
