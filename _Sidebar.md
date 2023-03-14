@@ -103,3 +103,40 @@
 - [DataManagerStartUp](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/wiki/CM.DataManagement#datamanagerstartup)
 
 </details>
+
+# [CM.InputManagement](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/wiki/CM.InputManagement)
+
+<details>
+<summary>CM.InputManagement List</summary>
+<br>
+
+## [InputManagement's map](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/wiki/CM.InputManagement#inputmanagements-map)
+
+## [Overview](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/wiki/CM.InputManagement#overview)
+
+- [What does InputManagement do?](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/wiki/CM.InputManagement#what-does-inputmanagement-do)
+- [How to use](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/wiki/CM.InputManagement#creating-key-map)
+  - [Creating key map](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/wiki/CM.InputManagement#how-to-use)
+  - [InputManager manipulation in code](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/wiki/CM.InputManagement#inputmanager-manipulation-in-code)
+
+## [Standard implementation](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/wiki/CM.InputManagement#standard-implementation)
+
+## [CLasses details](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/wiki/CM.InputManagement#classes-details)
+
+- [InputManager](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/wiki/CM.InputManagement#inputmanager)
+
+- [InputTable](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/wiki/CM.InputManagement#inputtable)
+
+- [InputSystemStartUp](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/wiki/CM.InputManagement#inputsystemstartup)
+
+- [InputSystemData](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/wiki/CM.InputManagement#inputsystemdata)
+
+- [InputTableSerializationSurrogate](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/wiki/CM.InputManagement#inputtableserializationsurrogate)
+
+- [Enumerators](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/wiki/CM.InputManagement#enumerators)
+  - [ControllerMode](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/wiki/CM.InputManagement#controllermode)
+  - [AxesType](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/wiki/CM.InputManagement#axestype)
+  - [KeyMode](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/wiki/CM.InputManagement#keymode)
+  - [CMKeyCode](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/wiki/CM.InputManagement#cmkeycode)
+
+</details>
