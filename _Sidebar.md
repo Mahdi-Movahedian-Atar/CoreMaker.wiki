@@ -115,8 +115,8 @@
 ## [Overview](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/wiki/CM.InputManagement#overview)
 
 - [What does InputManagement do?](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/wiki/CM.InputManagement#what-does-inputmanagement-do)
-- [How to use](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/wiki/CM.InputManagement#creating-key-map)
-  - [Creating key map](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/wiki/CM.InputManagement#how-to-use)
+- [How to use](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/wiki/CM.InputManagement#how-to-use)
+  - [Creating key map](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/wiki/CM.InputManagement#creating-key-map)
   - [InputManager manipulation in code](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/wiki/CM.InputManagement#inputmanager-manipulation-in-code)
 
 ## [Standard implementation](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/wiki/CM.InputManagement#standard-implementation)
