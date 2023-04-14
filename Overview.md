@@ -6,7 +6,7 @@
 > ![UML2_1](https://user-images.githubusercontent.com/110589825/186705253-ab3a8300-7f6f-44e1-ab81-f790ba60415d.png)
 >> ## How CoreMaker Works
 >> 
->> CoreMaker is made up of multiple packages with all placed into a multilevel hierarchy. Each package can only use packages that are located above the >> package in the same level or pakegaes in the previous levels.
+>> CoreMaker is made up of multiple packages with all placed into a multilevel hierarchy. Each package can only use packages that are located above the  package in the same level or pakegaes in the previous levels.
 >> 
 >> Editor level may use all other packages but not each other. 
 >> 
