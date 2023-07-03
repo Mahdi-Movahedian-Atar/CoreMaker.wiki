@@ -191,7 +191,7 @@
 
 ## [SequenceManagerEditor CLasses details](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/wiki/CM.SequenceManager#sequencemanagereditor-classes-details)
 
-- [SequenceManagerEditorUtilities](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/wiki/CM.SequenceManager#sequencemanagereditor-classes-details)
+- [SequenceManagerEditorUtilities](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/wiki/CM.SequenceManager#sequencemanagereditorutilities)
 
 - [ArgumentParentNode](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/wiki/CM.SequenceManager#argumentparentnode)
 
