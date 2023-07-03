@@ -77,25 +77,25 @@
 >>>[SequenceManagerElement(typeof(CustomSequence), SequenceType.Sequence)]
 >>>public class CustomSequence : Sequence
 >>>{
->>>	   //Custom variables
->>>	   private object _exampleVariables;
->>>		
->>>	   //Mandatory methods
->>>        public override IEnumerator Invoke()
->>>        {
->>>			//This method will be invoked when this node is activated.
->>>             //The action of the sequence must be performed at this point.
->>>        }
->>>        public override Sequence MakeSequence(SequenceManagerElementData elementData)
->>>        {
->>>             //The class will be initialized at this point.
->>>			//Each initialized class will receive its data from `elementData`.
->>>			//Note that a new instance of this class must be created and returned.
->>>			return new CustomSequence();
->>>        }
->>>		
->>>	   //Custom methods
->>>	   private void _exampleMethod(){}
+>>> 	//Custom variables
+>>> 	private object _exampleVariables;
+>>> 		
+>>> 	//Mandatory methods
+>>> 	public override IEnumerator Invoke()
+>>> 	{
+>>> 		//This method will be invoked when this node is activated.
+>>> 		//The action of the sequence must be performed at this point.
+>>> 	}
+>>> 	public override Sequence MakeSequence(SequenceManagerElementData elementData)
+>>> 	{
+>>> 		//The class will be initialized at this point.
+>>> 		//Each initialized class will receive its data from `elementData`.
+>>> 		//Note that a new instance of this class must be created and returned.
+>>> 		return new CustomSequence();
+>>> 	}
+>>> 		
+>>> 	//Custom methods
+>>> 	private void _exampleMethod(){}
 >>>}
 >>>
 >>>```
@@ -106,37 +106,37 @@
 >>>[SequenceManagerElement(typeof(CustomArgument), SequenceType.Argument)]
 >>>public class CustomArgument : Argument
 >>>{
->>>    //Custom variables
->>>    private object _exampleVariables;
->>>
->>>    //Mandatory methods
->>>    public override void EnterArgument()
->>>    {
->>>		//Once the argument is activated, this method will be called.
->>>    }
->>>    public override IEnumerator Invoke()
->>>    {
->>>		//This method will be called after the `EnterArgument` methods and will remain active as long as the class is active.
->>>		//While sequence nodes are automatically updated, in arguments, we should manually update the table.
->>>		//To update the table, you can utilize the `SequenceManager.UpdateTable()` function. The name of the table can be accessed through `this.TableName`, and the nodes that the argument can connect to can be obtained from `this.TargetSequenceName[i]`. 
+>>> 	//Custom variables
+>>> 	private object _exampleVariables;
+>>> 
+>>> 	//Mandatory methods
+>>> 	public override void EnterArgument()
+>>> 	{
+>>> 		//Once the argument is activated, this method will be called.
+>>> 	}
+>>> 	public override IEnumerator Invoke()
+>>> 	{
+>>> 		//This method will be called after the `EnterArgument` methods and will remain active as long as the class is active.
+>>> 		//While sequence nodes are automatically updated, in arguments, we should manually update the table.
+>>> 		//To update the table, you can utilize the `SequenceManager.UpdateTable()` function. The name of the table can be accessed through `this.TableName`, and the nodes that the argument can connect to can be obtained from `this.TargetSequenceName[i]`. 
 >>> 		SequenceManager.UpdateTable(TableName, TargetSequenceName[i]);
->>>		//Even if you plan to have the arguments function execute instantly, it is advisable to allow it to take at least one frame to complete in order to avoid overflowing and ensure proper processing.
->>>         yield return null;
->>>    }
->>>    public override void ExitArgument()
->>>    {
->>>		//Once the argument is deactivated, this method will be called.
->>>    }
->>>    public override Argument MakeArgument(SequenceManagerElementData elementData)
->>>    {
->>>         //The class will be initialized at this point.
->>>		//Each initialized class will receive its data from `elementData`.
->>>		//Note that a new instance of this class must be created and returned.
->>>		return new CustomArgument();
->>>    }
->>>	
->>>	//Custom methods
->>>	private void _exampleMethod(){}
+>>> 		//Even if you plan to have the arguments function execute instantly, it is advisable to allow it to take at least one frame to complete in order to avoid overflowing and ensure proper processing.
+>>> 		yield return null;
+>>> 	}
+>>> 	public override void ExitArgument()
+>>> 	{
+>>> 		//Once the argument is deactivated, this method will be called.
+>>> 	}
+>>> 	public override Argument MakeArgument(SequenceManagerElementData elementData)
+>>> 	{
+>>> 		//The class will be initialized at this point.
+>>> 		//Each initialized class will receive its data from `elementData`.
+>>> 		//Note that a new instance of this class must be created and returned.
+>>> 		return new CustomArgument();
+>>> 	}
+>>>  	
+>>> 	//Custom methods
+>>> 	private void _exampleMethod(){}
 >>>}
 >>>```
 >> - Nodes can access dynamic parameters through `SequenceManager.CurrentSequenceManager`. Additionally, you can access the functionality of the `SequenceManager` class through its static methods. I recommend reviewing the `SequenceManager` class in the Classes details section for more information on its capabilities and usage.
@@ -148,65 +148,65 @@
 >>>[Sequence("NodesName", "GroupsName")]
 >>>public class ExampleSequenceNode : SequenceParentNode
 >>>{
->>>	   //Mandatory Varables
->>>        private Port _inputPort;
->>>        private Port _outputPort;
->>>		
->>>	   //Custom variables
->>>	   private VisualElement _exampleVisualElement;
->>>		
->>>	   //Mandatory Mehods
->>>        public override void CreateNode(SequenceNodeData sequenceNodeData)
->>>        {
->>>		   //The two following values must be manually provided, or the node will not function properly.
->>>		   NodeData = sequenceNodeData;
->>>            NodeData.TypeName = "ExampleSequenceNode";
->>>		
->>>		   //Input ports must be placed within the `inputContainer` following the pattern below.
->>>            _inputPort = SequenceManagerEditorUtilities.SM_Port(this, "PortsName", PortType.SequenceInput);
->>>            inputContainer.Add(_inputPort);
->>>
->>>		   //Output ports must be placed within the `outputContainer` following the pattern below.
->>>            _outputPort = SequenceManagerEditorUtilities.SM_Port(this, "Output", PortType.SequenceOutput);
->>>            outputContainer.Add(_outputPort);
->>>			
->>>			//Create additional UI elements such as text fields, toggles, and more, and add them to the `extensionContainer` as follows.
->>>			//Use static methods in `SequenceManagerEditorUtilities` to create UI elements.
->>>			//Utilize `this.NodeData` to assign values to UI elements.
->>>			
->>>			//After adding elements to containers, the following methods should be called,
->>>             RefreshExpandedState();
->>>        }
->>>	   //Do not modify the following methods.
->>>        public override void SetNode( SequenceManagerGraphView sequenceManagerGraphView)
->>>        {
->>>            if (NodeData.Port != -1)
->>>            {
->>>                sequenceManagerGraphView.Add(_outputPort.ConnectTo((Port)sequenceManagerGraphView.ArgumentParentNodes[NodeData.Port].inputContainer[0]));
->>>            }
->>>        }
->>>	   //This method is invoked when the Save button is pressed.
->>>        public override SequenceNodeData SaveNode()
->>>        {
->>>		   //The position of the node must be manually specified.
->>>            NodeData.Vector = GetPosition().position;
->>>			
->>>		   //Assign data from UI elements back to this.NodeData and return it.
->>>            return NodeData;
->>>        }
->>>        public override SequenceManagerElementData CreateSequence()
->>>        {
->>>			//Create a SequenceManagerElementData and set its values from this.NodeData.
->>>			//Please note that this data is the same data used to create the sequence in its `MakeSequence` method.
->>>			SequenceManagerElementData exampleSequenceData = new SequenceManagerElementData;
->>>			
->>>			//Please make sure to specify the type of sequence that this node represents.
->>>			exampleSequenceData.Type = typeof(ExampleSequence).ToString()
->>>             return exampleSequenceData;
->>>        }
->>>		
->>>	   //Custom methods
->>>	   private void _exampleMethod(){}
+>>> 	//Mandatory Varables
+>>> 	private Port _inputPort;
+>>> 	private Port _outputPort;
+>>> 		
+>>> 	//Custom variables
+>>> 	private VisualElement _exampleVisualElement;
+>>> 		
+>>> 	//Mandatory Mehods
+>>> 	public override void CreateNode(SequenceNodeData sequenceNodeData)
+>>> 	{
+>>> 		//The two following values must be manually provided, or the node will not function properly.
+>>> 		NodeData = sequenceNodeData;
+>>> 		NodeData.TypeName = "ExampleSequenceNode";
+>>> 		
+>>> 		//Input ports must be placed within the `inputContainer` following the pattern below.
+>>> 		_inputPort = SequenceManagerEditorUtilities.SM_Port(this, "PortsName", PortType.SequenceInput);
+>>> 		inputContainer.Add(_inputPort);
+>>> 
+>>> 		//Output ports must be placed within the `outputContainer` following the pattern below.
+>>> 		_outputPort = SequenceManagerEditorUtilities.SM_Port(this, "Output", PortType.SequenceOutput);
+>>> 		outputContainer.Add(_outputPort);
+>>> 			
+>>> 		//Create additional UI elements such as text fields, toggles, and more, and add them to the `extensionContainer` as follows.
+>>> 		//Use static methods in `SequenceManagerEditorUtilities` to create UI elements.
+>>> 		//Utilize `this.NodeData` to assign values to UI elements.
+>>> 			
+>>> 		//After adding elements to containers, the following methods should be called,
+>>> 		RefreshExpandedState();
+>>> 	}
+>>> 	//Do not modify the following methods.
+>>> 	public override void SetNode( SequenceManagerGraphView sequenceManagerGraphView)
+>>> 	{
+>>> 		if (NodeData.Port != -1)
+>>> 		{
+>>> 			sequenceManagerGraphView.Add(_outputPort.ConnectTo((Port)sequenceManagerGraphView.ArgumentParentNodes[NodeData.Port].inputContainer[0]));
+>>> 		}
+>>> 	}
+>>> 	//This method is invoked when the Save button is pressed.
+>>> 	public override SequenceNodeData SaveNode()
+>>> 	{
+>>> 		//The position of the node must be manually specified.
+>>> 		NodeData.Vector = GetPosition().position;
+>>> 			
+>>> 		//Assign data from UI elements back to this.NodeData and return it.
+>>> 		return NodeData;
+>>> 	}
+>>> 	public override SequenceManagerElementData CreateSequence()
+>>> 	{
+>>> 		//Create a SequenceManagerElementData and set its values from this.NodeData.
+>>> 		//Please note that this data is the same data used to create the sequence in its `MakeSequence` method.
+>>> 		SequenceManagerElementData exampleSequenceData = new SequenceManagerElementData;
+>>> 			
+>>> 		//Please make sure to specify the type of sequence that this node represents.
+>>> 		exampleSequenceData.Type = typeof(ExampleSequence).ToString()
+>>> 		return exampleSequenceData;
+>>> 	}
+>>> 		
+>>> 	//Custom methods
+>>> 	private void _exampleMethod(){}
 >>>}
 >>> ```
 >>
@@ -215,83 +215,83 @@
 >>>[Argument("NodesName", "GroupsName")]
 >>>public class ExampleArgumentNode : ArgumentParentNode
 >>>{
->>>	   //Mandatory Varables
->>>        private Port _inputPort;
->>>	   //Argument can have multiple outputs
->>>        private Port _outputPortOne;
->>>	   private Port _outputPortTwo;
->>>	   private Port _outputPortThree;
->>>		
->>>	   //Custom variables
->>>	   private VisualElement _exampleVisualElement;
->>>		
->>>	   //Mandatory Mehods
->>>        public override void CreateNode(ArgumentNodeData argumentNodeData)
->>>        {
->>>		   //The two following values must be manually provided, or the node will not function properly.
->>>		   NodeData = argumentNodeData;
->>>            NodeData.TypeName = "ExampleArgumentNode";
->>>		
->>>		   //Input ports must be placed within the `inputContainer` following the pattern below.
->>>            _inputPort = SequenceManagerEditorUtilities.SM_Port(this, "PortsName", PortType.ArgumentInput);
->>>            inputContainer.Add(_inputPort);
->>>
->>>		   //Output ports must be placed within the `outputContainer` following the pattern below.
->>>            _outputPortOne = SequenceManagerEditorUtilities.SM_Port(this, "PortsOne", PortType.ArgumentOutput);
->>>		   _outputPortTwo = SequenceManagerEditorUtilities.SM_Port(this, "PortsTwo", PortType.ArgumentOutput);
->>>		   _outputPortThree = SequenceManagerEditorUtilities.SM_Port(this, "PortsThree", PortType.ArgumentOutput);
->>>            outputContainer.Add(_outputPortOne);
->>>		   outputContainer.Add(_outputPortTwo);
->>>		   outputContainer.Add(_outputPortThree);
->>>			
->>>		   //Create additional UI elements such as text fields, toggles, and more, and add them to the `extensionContainer` as follows.
->>>		   //Use static methods in `SequenceManagerEditorUtilities` to create UI elements.
->>>		   //Utilize `this.NodeData` to assign values to UI elements.
->>>			
->>>		   //After adding elements to containers, the following methods should be called,
->>>            RefreshExpandedState();
->>>        }
->>>	   //Modify the following method based on the number of output ports you have.
->>>        public override void SetNode( SequenceManagerGraphView sequenceManagerGraphView)
->>>        {
->>>            if (NodeData.Ports.Count != 0)
->>>            {
->>>                if (NodeData.Ports[0] != -1)
->>>                {
->>>                    sequenceManagerGraphView.Add(_outputPortOne.ConnectTo((Port)sequenceManagerGraphView.SequenceParentNodes[NodeData.Ports[0]].inputContainer[0]));
->>>                }
->>>                if (NodeData.Ports[1] != -1)
->>>                {
->>>                    sequenceManagerGraphView.Add(_outputPortTwo.ConnectTo((Port)sequenceManagerGraphView.SequenceParentNodes[NodeData.Ports[1]].inputContainer[0]));
->>>                }
->>>			   if (NodeData.Ports[2] != -1)
->>>                {
->>>                    sequenceManagerGraphView.Add(_outputPortThree.ConnectTo((Port)sequenceManagerGraphView.SequenceParentNodes[NodeData.Ports[2]].inputContainer[0]));
->>>                }
->>>            }
->>>        }
->>>	   //This method is invoked when the Save button is pressed.
->>>        public override SequenceNodeData SaveNode()
->>>        {
->>>		   //The position of the node must be manually specified.
->>>            NodeData.Vector = GetPosition().position;
->>>			
->>>		   //Assign data from UI elements back to this.NodeData and return it.
->>>            return NodeData;
->>>        }
->>>        public override SequenceManagerElementData CreateArgument()
->>>        {
->>>		   //Create a SequenceManagerElementData and set its values from this.NodeData.
->>>		   //Please note that this data is the same data used to create the sequence in its `MakeArgument` method.
->>>		   SequenceManagerElementData exampleArgumentData = new SequenceManagerElementData;
->>>			
->>>		   //Please make sure to specify the type of argument that this node represents.
->>>		   exampleArgumentData.Type = typeof(ExampleArgument).ToString()
->>>            return exampleArgumentData;
->>>        }
->>>		
->>>		//Custom methods
->>>	    private void _exampleMethod(){}
+>>> 	//Mandatory Varables
+>>> 	private Port _inputPort;
+>>> 	//Argument can have multiple outputs
+>>> 	private Port _outputPortOne;
+>>> 	private Port _outputPortTwo;
+>>> 	private Port _outputPortThree;
+>>> 		
+>>> 	//Custom variables
+>>> 	private VisualElement _exampleVisualElement;
+>>> 		
+>>> 	//Mandatory Mehods
+>>> 	public override void CreateNode(ArgumentNodeData argumentNodeData)
+>>> 	{
+>>> 		//The two following values must be manually provided, or the node will not function properly.
+>>> 		NodeData = argumentNodeData;
+>>> 		NodeData.TypeName = "ExampleArgumentNode";
+>>> 		
+>>> 		//Input ports must be placed within the `inputContainer` following the pattern below.
+>>> 		_inputPort = SequenceManagerEditorUtilities.SM_Port(this, "PortsName", PortType.ArgumentInput);
+>>> 		inputContainer.Add(_inputPort);
+>>> 
+>>> 		//Output ports must be placed within the `outputContainer` following the pattern below.
+>>> 		_outputPortOne = SequenceManagerEditorUtilities.SM_Port(this, "PortsOne", PortType.ArgumentOutput);
+>>> 		_outputPortTwo = SequenceManagerEditorUtilities.SM_Port(this, "PortsTwo", PortType.ArgumentOutput);
+>>> 		_outputPortThree = SequenceManagerEditorUtilities.SM_Port(this, "PortsThree", PortType.ArgumentOutput);
+>>> 		outputContainer.Add(_outputPortOne);
+>>> 		outputContainer.Add(_outputPortTwo);
+>>> 		outputContainer.Add(_outputPortThree);
+>>> 			
+>>> 		//Create additional UI elements such as text fields, toggles, and more, and add them to the `extensionContainer` as follows.
+>>> 		//Use static methods in `SequenceManagerEditorUtilities` to create UI elements.
+>>> 		//Utilize `this.NodeData` to assign values to UI elements.
+>>> 			
+>>> 		//After adding elements to containers, the following methods should be called,
+>>> 		RefreshExpandedState();
+>>> 	}
+>>> 	//Modify the following method based on the number of output ports you have.
+>>> 	public override void SetNode( SequenceManagerGraphView sequenceManagerGraphView)
+>>> 	{
+>>> 		if (NodeData.Ports.Count != 0)
+>>> 		{
+>>> 			if (NodeData.Ports[0] != -1)
+>>> 			{
+>>> 				sequenceManagerGraphView.Add(_outputPortOne.ConnectTo((Port)sequenceManagerGraphView.SequenceParentNodes[NodeData.Ports[0]].inputContainer[0]));
+>>> 			}
+>>> 			if (NodeData.Ports[1] != -1)
+>>> 			{
+>>> 				sequenceManagerGraphView.Add(_outputPortTwo.ConnectTo((Port)sequenceManagerGraphView.SequenceParentNodes[NodeData.Ports[1]].inputContainer[0]));
+>>> 			}
+>>> 			if (NodeData.Ports[2] != -1)
+>>> 			{
+>>> 				sequenceManagerGraphView.Add(_outputPortThree.ConnectTo((Port)sequenceManagerGraphView.SequenceParentNodes[NodeData.Ports[2]].inputContainer[0]));
+>>> 			}
+>>> 		}
+>>> 	}
+>>> 	//This method is invoked when the Save button is pressed.
+>>> 	public override SequenceNodeData SaveNode()
+>>> 	{
+>>> 		//The position of the node must be manually specified.
+>>> 		NodeData.Vector = GetPosition().position;
+>>> 			
+>>> 		//Assign data from UI elements back to this.NodeData and return it.
+>>> 		return NodeData;
+>>> 	}
+>>> 	public override SequenceManagerElementData CreateArgument()
+>>> 	{
+>>> 		//Create a SequenceManagerElementData and set its values from this.NodeData.
+>>> 		//Please note that this data is the same data used to create the sequence in its `MakeArgument` method.
+>>> 		SequenceManagerElementData exampleArgumentData = new SequenceManagerElementData;
+>>> 			
+>>> 		//Please make sure to specify the type of argument that this node represents.
+>>> 		exampleArgumentData.Type = typeof(ExampleArgument).ToString()
+>>> 		return exampleArgumentData;
+>>> 	}
+>>> 		
+>>> 	//Custom methods
+>>> 	private void _exampleMethod(){}
 >>>}
 >>> ```
 
