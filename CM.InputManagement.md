@@ -46,7 +46,9 @@
 
 ># CLasses details
 >> ## `InputManager`
+>>
 >> Inherits from: `MonoBehaviour`
+>>
 >> Manages the key events, axes events and input tables.
 >>>### Variables
 >>> | Type | Name | Description |
@@ -76,6 +78,7 @@
 >
 >> ## `InputTable`
 >> Inherits from: `ScriptableObject`
+>>
 >> Template for a set of events which can be swapped with another template.
 >>>### Variables
 >>> | Type | Name | Description |
@@ -104,10 +107,12 @@
 >
 >> ## `InputSystemData`
 >> Inherits from: `DataManagerSettingMainObject`, `IDataManagerMainObject`
+>>
 >> `CM.DataManagement` Implementation.
 >
 >> ## `InputTableSerializationSurrogate`
 >> Inherits from: `ISerializationSurrogate`
+>>
 >> Makes `InputTable` serializable.
 >
 >> ## Enumerators
