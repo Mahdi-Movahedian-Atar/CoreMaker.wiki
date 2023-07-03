@@ -7,7 +7,7 @@
 ***
 
 > # SequenceManager's map
-> 
+> ![UML2 - Copy_3](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/assets/110589825/a9f111a1-9994-4c63-a9ce-0fb091bf7915)
 > (May not be 100% accurate)
 
 ***
@@ -27,11 +27,11 @@
 >> 3. To incorporate the appropriate SequenceManagerAsset into the relevant scene within SequenceManagerSelector (`CoreMaker/ApplicationManagerSetting`) and select the save button.
 >
 >> ## How to use the SequenceManager
->> ImageOne
+>> ![1](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/assets/110589825/96c76b8b-83db-40db-8c6b-4d8e6c21cb7a)
 >> 1. Components
 >> 2. Graph view
 >>
->> ImageTwo
+>> ![2](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/assets/110589825/1100fa8a-ed4e-4741-a1ad-bd3f5664c1a0)
 >> 1. Save the current SequenceManager Asset.
 >> 2. Restore SequenceManager Asset to its previously saved state.
 >> 3. Name of the current SequenceManager Asset.
@@ -42,7 +42,7 @@
 >> 8. Float parameters.
 >> 9. Boolean parameters.
 >>
->>IMAGETHREE
+>> ![3](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/assets/110589825/006b4e16-2bc4-45f3-827e-5f1e280b54a1)
 >> 1. Order of tables.
 >> 2. Select the table to edit.
 >> 3. Delete the table.
@@ -50,19 +50,19 @@
 >> 5. State of table(Active or Inactive)
 >> 6. Add a new table.
 >>
->>IMAGEFOURE
+>> ![4](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/assets/110589825/467e25f9-6467-4645-bfdd-94302d8370c7)
 >> 1. Delete the parameter.
 >> 2. Name of the parameter.
 >> 3. Value of the parameter.
 >> 4. Add a new parameter.
 >>
->>IMAGEFIVE
+>> ![5](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/assets/110589825/97d52f17-49ee-4100-afd8-359e7251dcf6)
 >> 1. Start argument node, The sequence will begin at this node and this node cannot be deleted.
 >> 2. Sequence Nodes, Actions will occur within this node, which can be created by right-clicking and selecting the "Create Node" option from the context menu.
 >> 3. Argument Nodes, Logic nodes that usually have and condition to either continue or choose between output options. can be created by right-clicking and selecting the "Create Node" option from the context menu.
 >> 4. Groups, can be created by right-clicking and selecting the "Create Node" option from the context menu. Nodes can be added or removed from a group by first holding the shift button and drag and dropping the item into the groups.
 >>
->>ImageSix
+>> ![6](https://github.com/Mahdi-Movahedian-Atar/CoreMaker/assets/110589825/44f726e5-f1f4-4ddc-8c3a-7155d07bd436)
 >> 1. Type of the node.
 >> 2. Input. Each input point can accommodate multiple inputs.
 >> 3. Output. Each output point can only have one output.
